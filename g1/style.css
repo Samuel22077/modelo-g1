@@ -1,0 +1,118 @@
+body{margin: 0;
+background-color: rgb(32, 32, 32);}
+
+.topo{
+background-color: rgb(32, 32, 32);
+display: flex;
+gap: 20px;
+padding: 15px 30px;
+}
+
+.topo a{
+text-decoration: none;
+font-weight: bold;
+font-family: "Roboto", Arial, sans-serif
+}
+
+.globo{color: rgb(9, 113, 231);}
+.globo:hover{
+text-underline-offset: 16px;
+text-decoration: underline rgb(9, 113, 231);
+text-decoration-thickness: 2px;
+}
+
+.g1{color: orangered;}
+.g1:hover{
+text-underline-offset: 16px;
+text-decoration: underline orangered;
+text-decoration-thickness: 2px ;
+}
+.ge{color:rgb(88, 201, 84)}
+.ge:hover{
+text-decoration: underline rgb(88, 201, 84);
+text-underline-offset: 16px;
+text-decoration-thickness: 2px;
+}
+.gshow{color: orange}
+.gshow:hover{
+text-decoration: underline orange;
+text-underline-offset: 16px;
+text-decoration-thickness: 2px;
+}
+.globoplay{color: rgba(179, 36, 36, 0.993);}
+.globoplay:hover{
+text-underline-offset: 16px;
+text-decoration: underline rgba(179, 36, 36, 0.993);
+text-decoration-thickness: 2px;
+}
+.g1jogos{color:rgb(160, 54, 22)}
+.g1jogos:hover{
+text-decoration: underline rgb(160, 54, 22);
+text-underline-offset: 16px;
+text-decoration-thickness: 2px;
+}
+.oglobo{color:skyblue}
+.oglobo:hover{
+text-decoration: underline skyblue;
+text-decoration-thickness: 2px;
+text-underline-offset: 16px;
+}
+.valor{color:aqua}
+.valor:hover{
+text-decoration: underline aqua;
+text-decoration-thickness: 2px;
+text-underline-offset: 16px;    
+}
+.frente{
+background-color: red;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 10px 20px;
+}
+#pins{
+gap:10px;
+display: flex;
+}
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* esquerda grande, direita menor */
+  gap: 20px; /* espaço entre colunas */
+  max-width: 1200px;
+  margin: 50px auto; /* centraliza a div na página */
+}
+.card.grande {
+  background: #111; /* cor de fundo escura como G1 */
+  border-radius: 12px; /* cantos arredondados */
+  padding: 25px; /* espaço interno dentro do card */
+  color: white; /* cor do texto */
+  }
+  .card_categoria{
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+  .card.grande .titulo {
+  margin: 0; /* remove margens padrão do h1 */
+  font-weight: bold; /* deixa o texto em negrito */
+  font-size: 28px; /* tamanho maior para destaque */  
+  color: #ff5959; /* vermelho parecido com G1 */
+  font-size: 26px;
+line-height: 1.5;
+max-width: 700px;
+ padding: 60px 40px 10px 10px; 
+}
+
+.card.grande .descricao {
+  margin-top: 15px; /* espaço entre título e descrição */
+  color: #bbb; /* cinza médio para não competir com o título */
+
+}
+  
+  .coluna_1 img {
+  width: 100%; /* imagem ocupa toda largura do card */
+  height: 180px; /* altura fixa igual aos cards pequenos do G1 */
+  object-fit: cover; /* garante que a imagem preencha o espaço sem distorcer */
+  border-radius: 12px; /* cantos arredondados iguais ao card grande */
+  display: block; /* remove espaçamento indesejado abaixo da imagem */
+  }
